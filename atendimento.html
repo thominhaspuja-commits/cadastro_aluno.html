@@ -1,0 +1,55 @@
+        <!DOCTYPE html>
+        <html lang="pt-br">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Atendimento</title>
+        </head>
+        <body>
+            <header></header>
+            <h1>Atendimento</h1>
+        </header>
+        <main>
+            <section>
+                <h2>Formulário de atendimento</h2>
+                  <form method="post" name="cadastro_aluno" id="cadastro_aluno">
+            <label for="nome_aluno">Nome completo:</label> <br>
+            <input type="text" id="nome_aluno" name="nome_aluno" size="50">
+<br><br>
+            <label for="email">Email:</label> <br>
+            <input type="text" id="email" name="email" size="50">
+<br><br>
+            <label for="telefone">Telefone:</label> <br>
+            <input type="text" id="telefone" name="telefone" size="50">
+<br><br>
+            <label for="tipo_de_atendimento">Tipo de atendimento:</label> <br><br>
+            <select id="tipo_de_atendimento" name="tipo_de_atendimento">
+                <option value="duvida">Dúvida</option>
+                <option value="reclamacao">Reclamação</option>
+                <option value="sugestao">Sugestão</option>
+            </select>
+<br><br>
+            <label for="radio">Prioridade:</label> <br>
+            <input type="radio" id="alta" name="prioridade" size="50">
+            <label for="alta">Alta</label>
+            <input type="radio" id="media" name="prioridade" size="50">
+            <label for="media">Média</label>
+            <input type="radio" id="baixa" name="prioridade" size="50">
+            <label for="baixa">Baixa</label>
+<br><br>
+            <label for="descricao">Descrição detalhada:</label> <br>
+            <textarea id="descricao" name="descricao" rows="4" cols="50"></textarea>
+<br><br>
+            <label for="anexo">Anexar arquivo:</label> <br>
+            <input type="file" id="anexo" name="anexo">
+<br><br>
+            <label for="autorizar_contato">Autorizar contato:</label> <br>
+            <input type="checkbox" id="autorizar_contato" name="autorizar_contato">
+<br><br>
+            <input type="submit" value="Enviar">
+<br><br>            
+        </form>
+
+            
+        </body>
+        </html>
